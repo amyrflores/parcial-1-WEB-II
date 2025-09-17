@@ -1,0 +1,127 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cceeff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Grid Container */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(10, 60px); /* 10 columnas */
+    grid-template-rows: repeat(10, 60px);    /* 10 filas */
+}
+
+/* Títulos */
+.titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffd700;
+    font-weight: bold;
+    font-size: 20px;
+    border: 2px solid #333;
+}
+
+/* Título 1 ocupa filas 1-2 y 10 columnas */
+.titulo1 {
+    grid-column: 1 / 11;
+    grid-row: 1 / 3;
+}
+
+/* Título 2 ocupa filas 9-10 y 10 columnas */
+.titulo2 {
+    grid-column: 1 / 11;
+    grid-row: 9 / 11;
+}
+
+/* Flores ocupan filas 3-8 y 5 columnas cada una */
+.flor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ff69b4;
+    background-color: #fff0f5;
+}
+
+/* Flor 1: columnas 1-5, filas 3-8 */
+.flor1 {
+    grid-column: 1 / 6;
+    grid-row: 3 / 9;
+}
+
+/* Flor 2: columnas 6-10, filas 3-8 */
+.flor2 {
+    grid-column: 6 / 11;
+    grid-row: 3 / 9;
+}
+
+/* Flor */
+.flor {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.petalo {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: pink;
+    border-radius: 50%;
+    top: 10px;
+    left: 25px;
+    z-index: 2; 
+}
+
+.petalo1 { transform: rotate(0deg) translateX(25px); }
+.petalo2 { transform: rotate(90deg) translateX(25px); }
+.petalo3 { transform: rotate(180deg) translateX(25px); }
+.petalo4 { transform: rotate(270deg) translateX(25px); }
+
+.centro {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 50%;
+    top: 20px;
+    left: 35px;
+    z-index: 3; 
+}
+.tallo {
+    position: absolute;
+    width: 6px;
+    height: 90px;
+    background-color: green;
+    top: 50px;
+    left: 45px;
+    z-index: 1;
+}
+.hoja {
+    position: absolute;
+    width: 40px;      /* Antes 30px */
+    height: 20px;     /* Antes 20px */
+    background-color: green;
+    border-radius: 50%;
+    top: 70px;
+    z-index: 0;
+}
+
+.hoja1 { 
+    left: 1px;       /* Ajusta si es necesario */
+    transform: rotate(-30deg); 
+}
+.hoja2 { 
+    left: 50px;       /* Ajusta según el tamaño */
+    transform: rotate(30deg); 
+}
